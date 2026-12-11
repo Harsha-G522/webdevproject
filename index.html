@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Roamly — curated trips and inspiring destinations.">
+  <title>Roamly — Find your next escape</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#" aria-label="Roamly home">
+      <span class="brand-mark">R</span>
+      <span>roamly</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="active" href="#destinations">Destinations</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-button" id="themeToggle" aria-label="Toggle theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.5-.04-1-.12-1.48A7 7 0 0 1 13.48 3.12C13 3.04 12.5 3 12 3Z"/></svg>
+      </button>
+      <button class="profile-button" aria-label="Open profile">
+        <span>AM</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="destinations">
+      <div class="hero-copy">
+        <p class="eyebrow">Wander beyond the ordinary</p>
+        <h1>Where will you<br><em>go next?</em></h1>
+        <p class="hero-description">Handpicked stays, unforgettable experiences, and journeys designed around you.</p>
+
+        <form class="search-panel" id="searchForm">
+          <label class="search-field">
+            <span class="field-label">Destination</span>
+            <input id="destinationInput" type="text" placeholder="Where to?" autocomplete="off">
+          </label>
+          <label class="search-field">
+            <span class="field-label">Dates</span>
+            <input id="dateInput" type="text" placeholder="Add dates" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'">
+          </label>
+          <label class="search-field">
+            <span class="field-label">Travelers</span>
+            <select id="travelerInput">
+              <option>1 traveler</option>
+              <option>2 travelers</option>
+              <option>3 travelers</option>
+              <option>4+ travelers</option>
+            </select>
+          </label>
+          <button class="search-button" type="submit" aria-label="Search trips">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+          </button>
+        </form>
+      </div>
+
+      <div class="hero-visual">
+        <div class="image-card main-card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Clear turquoise sea beside a tropical beach">
+          <div class="location-tag"><span>★ 4.9</span><strong>Siargao, Philippines</strong></div>
+        </div>
+        <div class="image-card floating-card">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=500&q=85" alt="Mountain lake surrounded by hills">
+        </div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+      </div>
+    </section>
+
+    <section class="trending" id="experiences">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Popular right now</p>
+          <h2>Trending destinations</h2>
+        </div>
+        <div class="carousel-controls">
+          <button id="prevButton" aria-label="Previous destinations">←</button>
+          <button id="nextButton" aria-label="Next destinations">→</button>
+        </div>
+      </div>
+
+      <div class="destination-grid" id="destinationGrid">
+        <article class="destination-card" data-name="Amalfi Coast">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=700&q=85" alt="Colorful houses on the Amalfi Coast">
+            <button class="favorite-button" aria-label="Save Amalfi Coast">♡</button>
+          </div>
+          <div class="card-details">
+            <div><h3>Amalfi Coast</h3><p>Italy</p></div>
+            <strong><small>from</small> $280</strong>
+          </div>
+        </article>
+
+        <article class="destination-card" data-name="Bali">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=700&q=85" alt="Traditional temple in Bali">
+            <button class="favorite-button" aria-label="Save Bali">♡</button>
+          </div>
+          <div class="card-details">
+            <div><h3>Bali</h3><p>Indonesia</p></div>
+            <strong><small>from</small> $190</strong>
+          </div>
+        </article>
+
+        <article class="destination-card" data-name="Cappadocia">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1527838832700-5059252407fa?auto=format&fit=crop&w=700&q=85" alt="Hot air balloons over Cappadocia">
+            <button class="favorite-button" aria-label="Save Cappadocia">♡</button>
+          </div>
+          <div class="card-details">
+            <div><h3>Cappadocia</h3><p>Türkiye</p></div>
+            <strong><small>from</small> $220</strong>
+          </div>
+        </article>
+
+        <article class="destination-card" data-name="Swiss Alps">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1527668752968-14dc70a27c95?auto=format&fit=crop&w=700&q=85" alt="Snow-covered mountains in the Swiss Alps">
+            <button class="favorite-button" aria-label="Save Swiss Alps">♡</button>
+          </div>
+          <div class="card-details">
+            <div><h3>Swiss Alps</h3><p>Switzerland</p></div>
+            <strong><small>from</small> $310</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
